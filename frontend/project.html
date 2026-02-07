@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartERP Project Dashboard</title>
+  <style>
+    /* General Layout */
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #34495e;
+      padding: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    table th {
+      background: #2980b9;
+      color: white;
+    }
+
+    table tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    /* Progress Bar */
+    .progress-container {
+      background: #ddd;
+      border-radius: 20px;
+      margin: 10px 0;
+      height: 20px;
+      width: 100%;
+    }
+
+    .progress-bar {
+      height: 100%;
+      border-radius: 20px;
+      text-align: center;
+      color: white;
+      font-size: 12px;
+      line-height: 20px;
+    }
+
+    .p-30 { width: 30%; background: #e67e22; }
+    .p-60 { width: 60%; background: #f1c40f; }
+    .p-90 { width: 90%; background: #27ae60; }
+
+    /* Footer */
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SmartERP Project Dashboard</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#planning">Project Planning</a></li>
+      <li><a href="#tasks">Task Assignment</a></li>
+      <li><a href="#progress">Progress Tracking</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Project Planning Section -->
+    <section id="planning" class="card">
+      <h2>Project Planning</h2>
+      <table>
+        <thead>
+          <tr><th>Project Name</th><th>Start Date</th><th>End Date</th><th>Manager</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Website Redesign</td><td>01 Feb 2026</td><td>15 Mar 2026</td><td>Maheshwari</td></tr>
+          <tr><td>ERP Integration</td><td>10 Feb 2026</td><td>30 Apr 2026</td><td>Devyani</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Task Assignment Section -->
+    <section id="tasks" class="card">
+      <h2>Task Assignment</h2>
+      <table>
+        <thead>
+          <tr><th>Task</th><th>Assigned To</th><th>Deadline</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>UI Design</td><td>Alice</td><td>20 Feb 2026</td><td>In Progress</td></tr>
+          <tr><td>Database Setup</td><td>Bob</td><td>25 Feb 2026</td><td>Pending</td></tr>
+          <tr><td>API Development</td><td>Charlie</td><td>05 Mar 2026</td><td>Completed</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Progress Tracking Section -->
+    <section id="progress" class="card">
+      <h2>Progress Tracking</h2>
+      <p>Website Redesign</p>
+      <div class="progress-container">
+        <div class="progress-bar p-30">30%</div>
+      </div>
+
+      <p>ERP Integration</p>
+      <div class="progress-container">
+        <div class="progress-bar p-60">60%</div>
+      </div>
+
+      <p>Mobile App Launch</p>
+      <div class="progress-container">
+        <div class="progress-bar p-90">90%</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SmartERP © 2026 | Project Module</p>
+  </footer>
+</body>
+</html>

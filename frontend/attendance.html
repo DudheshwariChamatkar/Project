@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ERP – Attendance & Leave Management</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6f9;
+      }
+
+      .header {
+        background: #1f3c88;
+        color: #fff;
+        padding: 15px 30px;
+        font-size: 22px;
+      }
+
+      .container {
+        padding: 25px;
+      }
+
+      .section {
+        background: #fff;
+        padding: 20px;
+        margin-bottom: 25px;
+        border-radius: 6px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      .section h2 {
+        margin-top: 0;
+        color: #1f3c88;
+      }
+
+      /* form layout */
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+      }
+
+      .form-group label {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 5px;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+      }
+
+      .form-group textarea {
+        resize: none;
+        height: 60px;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #1f3c88;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #162f6d;
+      }
+
+      /* table */
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      table th,
+      table td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        font-size: 14px;
+      }
+
+      table th {
+        background: #1f3c88;
+        color: white;
+        text-align: left;
+      }
+
+      .status-present {
+        color: green;
+        font-weight: bold;
+      }
+      .status-absent {
+        color: red;
+        font-weight: bold;
+      }
+      .status-leave {
+        color: #e67e22;
+        font-weight: bold;
+      }
+
+      .footer {
+        text-align: center;
+        font-size: 13px;
+        color: #666;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">Company ERP – Attendance & Leave Management</div>
+
+    <div class="container">
+      <!-- ================= Attendance Entry ================= -->
+
+      <div class="section">
+        <h2>Mark Employee Attendance</h2>
+
+        <form>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Employee ID</label>
+              <input type="text" placeholder="EMP001" />
+            </div>
+
+            <div class="form-group">
+              <label>Employee Name</label>
+              <input type="text" placeholder="John Doe" />
+            </div>
+
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" />
+            </div>
+
+            <div class="form-group">
+              <label>Status</label>
+              <select>
+                <option>Present</option>
+                <option>Absent</option>
+                <option>On Leave</option>
+                <option>Half Day</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit">Save Attendance</button>
+        </form>
+      </div>
+
+      <!-- ================= Attendance Register ================= -->
+
+      <div class="section">
+        <h2>Attendance Register</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Employee ID</th>
+              <th>Employee Name</th>
+              <th>Department</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>2026-02-07</td>
+              <td>EMP001</td>
+              <td>John Doe</td>
+              <td>IT</td>
+              <td class="status-present">Present</td>
+            </tr>
+
+            <tr>
+              <td>2026-02-07</td>
+              <td>EMP002</td>
+              <td>Mary Smith</td>
+              <td>HR</td>
+              <td class="status-leave">On Leave</td>
+            </tr>
+
+            <tr>
+              <td>2026-02-07</td>
+              <td>EMP003</td>
+              <td>Alex Brown</td>
+              <td>Finance</td>
+              <td class="status-absent">Absent</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ================= Leave Application ================= -->
+
+      <div class="section">
+        <h2>Employee Leave Application</h2>
+
+        <form>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Employee ID</label>
+              <input type="text" placeholder="EMP001" />
+            </div>
+
+            <div class="form-group">
+              <label>Employee Name</label>
+              <input type="text" placeholder="John Doe" />
+            </div>
+
+            <div class="form-group">
+              <label>Leave Type</label>
+              <select>
+                <option>Casual Leave</option>
+                <option>Sick Leave</option>
+                <option>Annual Leave</option>
+                <option>Unpaid Leave</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>From Date</label>
+              <input type="date" />
+            </div>
+
+            <div class="form-group">
+              <label>To Date</label>
+              <input type="date" />
+            </div>
+
+            <div class="form-group">
+              <label>Reason</label>
+              <textarea></textarea>
+            </div>
+          </div>
+
+          <button type="submit">Submit Leave Request</button>
+        </form>
+      </div>
+
+      <!-- ================= Leave Records ================= -->
+
+      <div class="section">
+        <h2>Leave Records</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Employee ID</th>
+              <th>Name</th>
+              <th>Leave Type</th>
+              <th>From</th>
+              <th>To</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>EMP002</td>
+              <td>kashak Smith</td>
+              <td>Sick Leave</td>
+              <td>2026-02-06</td>
+              <td>2026-02-07</td>
+              <td>Approved</td>
+            </tr>
+
+            <tr>
+              <td>EMP003</td>
+              <td>devyani Brown</td>
+              <td>Annual Leave</td>
+              <td>2026-02-10</td>
+              <td>2026-02-15</td>
+              <td>Pending</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="footer">© 2026 Company ERP System</div>
+  </body>
+</html>

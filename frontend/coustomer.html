@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SmartERP Sales Dashboard</title>
+    <style>
+      /* General Layout */
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        background: #f4f6f9;
+        color: #333;
+      }
+
+      header {
+        background: #2c3e50;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      nav {
+        background: #34495e;
+        padding: 10px;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+      }
+
+      nav ul li {
+        margin: 0 15px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 8px;
+        padding: 20px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #2c3e50;
+        margin-bottom: 10px;
+      }
+
+      /* Tables */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+
+      table th,
+      table td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+      }
+
+      table th {
+        background: #2980b9;
+        color: white;
+      }
+
+      table tr:nth-child(even) {
+        background: #f9f9f9;
+      }
+
+      /* Footer */
+      footer {
+        background: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>SmartERP Sales Dashboard</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#customers">Customers</a></li>
+        <li><a href="#leads">Leads & Opportunities</a></li>
+        <li><a href="#reports">Sales Reports</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Customers Section -->
+      <section id="customers" class="card">
+        <h2>Customer Database</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Company</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Palak</td>
+              <td>palak@example.com</td>
+              <td>+91 9876543210</td>
+              <td>ABC Corp</td>
+            </tr>
+            <tr>
+              <td>Gauri</td>
+              <td>gauri@example.com</td>
+              <td>+91 9123456780</td>
+              <td>XYZ Ltd</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Leads Section -->
+      <section id="leads" class="card">
+        <h2>Leads & Opportunities</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Customer</th>
+              <th>Status</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Website Redesign</td>
+              <td> Devyani Shende</td>
+              <td>In Progress</td>
+              <td>5,00000</td>
+            </tr>
+            <tr>
+              <td>ERP Integration</td>
+              <td>Kashak Bawankar</td>
+              <td>Won</td>
+              <td>12,00000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Reports Section -->
+      <section id="reports" class="card">
+        <h2>Sales Reports</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Total Sales</th>
+              <th>Total Leads</th>
+              <th>Opportunities Won</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>January</td>
+              <td>20,00000</td>
+              <td>15</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>February</td>
+              <td>35,00000</td>
+              <td>20</td>
+              <td>12</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>SmartERP © 2026 | Sales Module</p>
+    </footer>
+  </body>
+</html>
